@@ -142,7 +142,12 @@ plt.legend()
 plt.grid()
 plt.show()
 ```
-## Sample Output
+
+## Tabulation
+<img width="1280" height="710" alt="image" src="https://github.com/user-attachments/assets/b0d68560-5686-4f4b-a672-3e4eacfeadf9" />
+
+
+## Output
 
 <img width="567" height="455" alt="image" src="https://github.com/user-attachments/assets/6a609645-111b-4980-833c-316de858dec0" />
 
